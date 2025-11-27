@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>P5.js 과제 모음</title>
+</head>
+<body>
+  <h1>P5.js 과제 모음</h1>
+
+  <ol>
+    <li><a href="static-crocodile/index.html">안 움직이는 악어</a></li>
+    <li><a href="moving-crocodile/index.html">움직이는 악어</a></li>
+    <li><a href="static-face/index.html">안 움직이는 얼굴</a></li>
+    <li><a href="moving-face/index.html">움직이는 얼굴</a></li>
+  </ol>
+</body>
+</html>
